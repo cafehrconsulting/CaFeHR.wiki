@@ -61,8 +61,7 @@
 <div class="service">
     <h3>Gestión de Conflictos y Resolución</h3>
     <p>Brindamos herramientas y procesos para manejar conflictos en el lugar de trabajo de manera efectiva y promover un ambiente de trabajo armonioso.</p>
-    <a href="gestion-de-conflictos.html" class="btn">Más información</a>
-</div>
+ 
 
 
 
