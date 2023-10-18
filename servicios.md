@@ -64,11 +64,7 @@
     <a href="gestion-de-conflictos.html" class="btn">Más información</a>
 </div>
 
-<div class="service">
-    <h3>Optimización de Recursos Humanos</h3>
-    <p>Evaluamos y optimizamos la estructura del personal para maximizar la eficiencia operativa y reducir costos laborales innecesarios.</p>
-    <a href="optimizacion-de-recursos-humanos.html" class="btn">Más información</a>
-</div>
+
 
 
 
