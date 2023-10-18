@@ -47,6 +47,17 @@
     <p>Ayudamos a implementar sistemas de evaluación del rendimiento y proporcionamos retroalimentación para mejorar la calidad del servicio y la satisfacción del cliente.</p>
     <a href="evaluacion.html" class="btn">Más información</a>
 </div>
+<div class="service">
+    <h3>Gestión de Conflictos y Resolución</h3>
+    <p>Brindamos herramientas y procesos para manejar conflictos en el lugar de trabajo de manera efectiva y promover un ambiente de trabajo armonioso.</p>
+    <a href="gestion-de-conflictos.html" class="btn">Más información</a>
+</div>
+
+<div class="service">
+    <h3>Optimización de Recursos Humanos</h3>
+    <p>Evaluamos y optimizamos la estructura del personal para maximizar la eficiencia operativa y reducir costos laborales innecesarios.</p>
+    <a href="optimizacion-de-recursos-humanos.html" class="btn">Más información</a>
+</div>
 
 
 
