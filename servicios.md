@@ -14,25 +14,25 @@
     <section class="service">
         <h2>Selección de Personal</h2>
         <p>Ayudamos a las empresas a reclutar y contratar talento en todos los niveles y campos.</p>
-        <a href="seleccion-de-personal.html">Más información</a>
+        <a href="seleccion-de-personal.html" class="btn">Más información</a>
     </section>
 
     <section class="service">
         <h2>Capacitación y Desarrollo de Empleados</h2>
         <p>Ofrecemos programas de capacitación y desarrollo para mejorar las habilidades y el rendimiento de tu equipo en cualquier industria.</p>
-        <a href="capacitacion-y-desarrollo.html">Más información</a>
+        <a href="capacitacion-y-desarrollo.html" class="btn">Más información</a>
     </section>
 
     <section class="service">
         <h2>Gestión de Nóminas y Beneficios</h2>
         <p>Ayudamos a las empresas a administrar nóminas y beneficios de manera eficiente, garantizando el cumplimiento normativo en todas las industrias.</p>
-        <a href="gestion-de-nominas-y-beneficios.html">Más información</a>
+        <a href="gestion-de-nominas-y-beneficios.html" class="btn">Más información</a>
     </section>
 
     <section class="service">
         <h2>Programación de Personal</h2>
         <p>Proporcionamos soluciones para programar al personal de manera eficaz, teniendo en cuenta las necesidades específicas de cada industria.</p>
-        <a href="programacion-de-personal.html">Más información</a>
+        <a href="programacion-de-personal.html" class="btn">Más información</a>
     </section>
 
     <!-- Agrega más secciones para otros servicios de recursos humanos -->
@@ -41,6 +41,10 @@
         <p>&copy; 2023 CafeHR. Todos los derechos reservados.</p>
     </footer>
 </body>
+
+</html>
+
+
 
 
 
