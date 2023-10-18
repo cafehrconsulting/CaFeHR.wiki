@@ -50,8 +50,7 @@
 <div class="service">
     <h3>Gestión de Nóminas y Beneficios</h3>
     <p>Ayudamos a los restaurantes a administrar las nóminas, beneficios y cumplir con las obligaciones fiscales y normativas relacionadas con el empleo.</p>
-    <a href="nominas.html" class="btn">Más información</a>
-</div>
+
 
 
 
