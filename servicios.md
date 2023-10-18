@@ -58,9 +58,7 @@
     <p>Evaluamos y optimizamos la estructura del personal para maximizar la eficiencia operativa y reducir costos laborales innecesarios.</p>
     <a href="optimizacion-de-recursos-humanos.html" class="btn">Más información</a>
 </div>
-<div class="service">
-    <h3>Gestión de Conflictos y Resolución</h3>
-    <p>Brindamos herramientas y procesos para manejar conflictos en el lugar de trabajo de manera efectiva y promover un ambiente de trabajo armonioso.</p>
+
  
 
 
