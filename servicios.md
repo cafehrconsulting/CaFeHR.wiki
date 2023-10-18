@@ -53,17 +53,9 @@
     <a href="nominas.html" class="btn">Más información</a>
 </div>
 
-<div class="service">
-    <h3>Programación de Personal</h3>
-    <p>Proporcionamos soluciones para programar eficientemente al personal, teniendo en cuenta la demanda del restaurante y las regulaciones laborales.</p>
-    <a href="programacion.html" class="btn">Más información</a>
-</div>
 
-<div class="service">
-    <h3>Cumplimiento Normativo</h3>
-    <p>Asesoramos a los restaurantes sobre las leyes laborales, regulaciones de seguridad alimentaria y otros aspectos normativos que afectan la industria de la restauración.</p>
-    <a href="cumplimiento.html" class="btn">Más información</a>
-</div>
+
+
 
 
 
