@@ -1,0 +1,3 @@
+Estoy aquí para proporcionar información, responder preguntas y ofrecer asistencia en una amplia variedad de temas. Si tienes una pregunta o un problema específico en mente, no dudes en compartirlo, y estaré encantado de proporcionarte la mejor respuesta o solución posible en base a mi conocimiento y habilidades.
+
+Por favor, describe tu caso o pregunta en detalle para que pueda entenderlo y brindarte la asistencia adecuada. ¡Estoy listo para ayudarte en lo que necesites!
