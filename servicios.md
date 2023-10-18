@@ -58,6 +58,11 @@
     <p>Evaluamos y optimizamos la estructura del personal para maximizar la eficiencia operativa y reducir costos laborales innecesarios.</p>
     <a href="optimizacion-de-recursos-humanos.html" class="btn">Más información</a>
 </div>
+<div class="service">
+    <h3>Selección de Personal</h3>
+    <p>Ayudamos a los restaurantes a reclutar y contratar personal altamente calificado.</p>
+    <a href="seleccion-de-personal.html" class="btn">Más información</a>
+</div>
 
  
 
