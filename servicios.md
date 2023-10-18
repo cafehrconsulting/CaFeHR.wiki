@@ -1,85 +1,75 @@
-<button class="service-button">
-    Consultoría Estratégica
-</button>
-<button class="service-button">
-    Desarrollo de Talento
-</button>
-<button class="service-button">
-    Gestión de Recursos Humanos
-</button>
-<button class="service-button">
-    Análisis y Estrategia
-</button>
-Botón de Servicio 5:
-
-html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Recursos Humanos</title>
+    <link rel="stylesheet" type="text/css" href="estilos.css">
+</head>
+<body>
+    <h1>Posiciones de Recursos Humanos</h1>
+    
+    <ul>
+        <li>
+            <h2>Gerente de Recursos Humanos</h2>
+            <p>Descripción del trabajo para el gerente de RRHH.</p>
+            <button class="btn">Solicitar información</button>
+        </li>
+        
+        <li>
+            <h2>Especialista en Contratación</h2>
+            <p>Descripción del trabajo para el especialista en contratación.</p>
+            <button class="btn">Solicitar información</button>
+        </li>
+        
+        <!-- Agrega más elementos de lista según sea necesario -->
+    </ul>
+</body>
+</html>
+CSS (en un archivo "estilos.css"):
+css
 Copy code
-<button class="service-button">
-    Formación y Desarrollo
-</button>
-Botón de Servicio 6:
+/* estilos.css */
 
-html
-Copy code
-<button class="service-button">
-    Soluciones de Recursos Humanos
-</button>
-Botón de Servicio 7:
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    text-align: center;
+}
 
-html
-Copy code
-<button class="service-button">
-    Formación Personalizada
-</button>
-Botón de Servicio 8:
+h1 {
+    color: #333;
+}
 
-html
-Copy code
-<button class="service-button">
-    Evaluación de Desempeño
-</button>
-Botón de Servicio 9:
+ul {
+    list-style-type: none;
+    padding: 0;
+}
 
-html
-Copy code
-<button class="service-button">
-    Desarrollo Organizacional
-</button>
-Mis disculpas nuevamente por la repetición anterior. Estos botones representan diferentes servicios que puedes ofrecer en tu sitio web sin repeticiones.
+li {
+    margin: 20px 0;
+    border: 1px solid #ccc;
+    padding: 10px;
+}
 
+h2 {
+    color: #666;
+}
 
+p {
+    color: #888;
+}
 
+.btn {
+    background-color: #3498db;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
 
-User
-agrega resolucion de conflictos laborals  y conciliaciones  agrega por separado investigaciones administrativas agrega por separado medidas de desempeno
-ChatGPT
-Por supuesto, aquí están los botones adicionales para representar los servicios de resolución de conflictos laborales, conciliaciones, investigaciones administrativas y medidas de desempeño:
-
-Botón de Servicio 11:
-html
-Copy code
-<button class="service-button">
-    Resolución de Conflictos Laborales
-</button>
-Botón de Servicio 12:
-html
-Copy code
-<button class="service-button">
-    Conciliaciones
-</button>
-Botón de Servicio 13:
-html
-Copy code
-<button class="service-button">
-    Investigaciones Administrativas
-</button>
-Botón de Servicio 14:
-html
-Copy code
-<button class="service-button">
-    Medidas de Desempeño
-</button>
-
+.btn:hover {
+    background-color: #2980b9;
+}
 
 
 
