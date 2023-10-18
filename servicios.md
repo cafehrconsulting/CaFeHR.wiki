@@ -65,11 +65,7 @@
     <a href="cumplimiento.html" class="btn">Más información</a>
 </div>
 
-<div class="service">
-    <h3>Evaluación del Rendimiento y Retroalimentación</h3>
-    <p>Ayudamos a implementar sistemas de evaluación del rendimiento y proporcionamos retroalimentación para mejorar la calidad del servicio y la satisfacción del cliente.</p>
-    <a href="evaluacion.html" class="btn">Más información</a>
-</div>
+
 
 
 
