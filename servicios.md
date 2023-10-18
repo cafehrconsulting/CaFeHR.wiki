@@ -47,4 +47,36 @@
     <p>Ayudamos a implementar sistemas de evaluación del rendimiento y proporcionamos retroalimentación para mejorar la calidad del servicio y la satisfacción del cliente.</p>
     <a href="evaluacion.html" class="btn">Más información</a>
 </div>
+<div class="service">
+    <h3>Gestión de Nóminas y Beneficios</h3>
+    <p>Ayudamos a los restaurantes a administrar las nóminas, beneficios y cumplir con las obligaciones fiscales y normativas relacionadas con el empleo.</p>
+    <a href="nominas.html" class="btn">Más información</a>
+</div>
+
+<div class="service">
+    <h3>Programación de Personal</h3>
+    <p>Proporcionamos soluciones para programar eficientemente al personal, teniendo en cuenta la demanda del restaurante y las regulaciones laborales.</p>
+    <a href="programacion.html" class="btn">Más información</a>
+</div>
+
+<div class="service">
+    <h3>Cumplimiento Normativo</h3>
+    <p>Asesoramos a los restaurantes sobre las leyes laborales, regulaciones de seguridad alimentaria y otros aspectos normativos que afectan la industria de la restauración.</p>
+    <a href="cumplimiento.html" class="btn">Más información</a>
+</div>
+
+<div class="service">
+    <h3>Evaluación del Rendimiento y Retroalimentación</h3>
+    <p>Ayudamos a implementar sistemas de evaluación del rendimiento y proporcionamos retroalimentación para mejorar la calidad del servicio y la satisfacción del cliente.</p>
+    <a href="evaluacion.html" class="btn">Más información</a>
+</div>
+
+
+
+
+
+
+
+
+
 
